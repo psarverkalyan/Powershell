@@ -1,0 +1,38 @@
+{
+  "Entities": [
+    {
+      "Name": "Entity1_Production",
+      "DomainController": "dc01.entity1.com",
+      "Domain": "entity1.com",
+      "Description": "Production Environment - Entity 1"
+    },
+    {
+      "Name": "Entity2_Production",
+      "DomainController": "dc01.entity2.com",
+      "Domain": "entity2.com",
+      "Description": "Production Environment - Entity 2"
+    },
+    {
+      "Name": "Entity3_Production",
+      "DomainController": "dc01.entity3.com",
+      "Domain": "entity3.com",
+      "Description": "Production Environment - Entity 3"
+    }
+  ],
+  "OutputPath": "C:\\AD_DataDumps",
+  "IncludeAttributes": [
+    "DisplayName",
+    "SamAccountName",
+    "UserPrincipalName",
+    "EmailAddress",
+    "Department",
+    "Title",
+    "Manager",
+    "Enabled",
+    "Created",
+    "Modified",
+    "LastLogonDate",
+    "PasswordLastSet",
+    "MemberOf"
+  ]
+}
